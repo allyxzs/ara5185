@@ -1,0 +1,10 @@
+name: ara5185
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Roguelikes Planner — Local roguelikes planner with goals, tasks, deadlines and on-device reminders (ARA 5185, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5185:
+    main: src/main.cr
